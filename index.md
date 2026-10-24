@@ -21,7 +21,7 @@ Previously, I was a postdoctoral researcher at the Allen Institute for AI (Ai2) 
     <li><strong>Summer 2026</strong>: Reddit r/askscience <a href="https://www.reddit.com/r/askscience/comments/1vm665h/askscience_ama_series_i_am_a_natural_language/">AMA</a>.</li>
     <li><strong>Summer 2026</strong>: SAC and best paper committee member for EMNLP 2026.</li>
     <li><strong>Summer 2026</strong>: New <a href="https://www.lesswrong.com/posts/z9fPtghFxELBXebY3/evaluating-chain-of-thought-monitorability-is-still-an-open">blogpost</a> on the state of Chain-of-Thought Monitorability evaluations.</li>
-    <li><strong>Summer 2026</strong>: One <a href="https://arxiv.org/abs/2604.08524">paper</a> at EMNLP on finding steering vector circuits and doing circuit attribution for long-form generation.</li>
+    <li><strong>Summer 2026</strong>: One <a href="https://arxiv.org/abs/2604.08524">paper</a> at EMNLP on finding steering vector circuits and doing circuit attribution for long-form generation. <a href="{{ site.baseurl }}/assets/poster_emnlp26.pdf">Poster</a></li>
     <li><strong>Summer 2026</strong>: Thanks to AI2, <a href="https://www.umiacs.umd.edu/news-events/news/clip-researchers-receive-aim-seed-grant-study-roots-ai-bias">AIM</a>, and <a href="https://withmartian.com/prize">Martian</a> for recent funding supporting the lab.</li>
     <!-- https://today.umd.edu/aim-seed-grants-support-11-ai-research-projects -->
     <li><strong>Summer 2026</strong>: One <a href="https://arxiv.org/abs/2604.04902">paper</a> at COLM on interpreting latent reasoning models.</li>
