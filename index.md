@@ -4,12 +4,13 @@ layout: default
 
 I am a tenure-track assistant professor in the Department of Computer Science at the University of Maryland, College Park (UMD). I am a member of the [CLIP (Computational Linguistics and Information Processing) lab](https://wiki.umiacs.umd.edu/clip/index.php/Main_Page).
 
+**I am recruiting 1-2 PhD students to start fall 2027. UMD CS' application deadline is December 4, 2026. Please apply [here](https://www.cs.umd.edu/grad/apply) and list me by name.** \\
+I am unable to respond to emails regarding PhD admissions, but I check each application that mentions me as a prospective advisor. Please see my [Contact page]({{ site.baseurl }}/contact/#phd-admissions-2027-cycle) for more info, including topics of interest.
+
 My expertise is at the intersection of natural language processing (NLP), empirical machine learning, and explainable AI. I research the **interpretability of language models (LMs)** and other neural networks, with the goal of increasing their transparency, reliability, safety, and utility. I also focus on providing natural language explanations to users of LMs that are faithful to models' internal operations.
 
 Previously, I was a postdoctoral researcher at the Allen Institute for AI (Ai2) and the University of Washington, working with [Ashish Sabharwal](https://scholar.google.com/citations?user=7VspfeAAAAAJ) and [Hannaneh Hajishirzi](https://hannaneh.ai/). Before that, I received my M.S. and Ph.D. degrees in computer science from Georgia Tech, where I was advised by [Mark Riedl](https://eilab.gatech.edu/mark-riedl.html).
 <!-- I spent time during my PhD at Ai2 working with Ana Marasović, Noah Smith, Swabha Swayamdipta, Jack Hessel, and Yejin Choi; and at Google Brain working with Edward Choi, Gerardo Flores, and Andrew Dai.-->
-
-<!-- **I am recruiting 2 PhD students to start fall 2026. UMD CS' application deadline is December 5, 2025. Please see my "Contact" page for more info, including topics of interest.** -->
 
 ### [Short Bio for Talks]({{ site.url }}/assets/bio.txt)
 
