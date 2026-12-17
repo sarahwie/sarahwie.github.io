@@ -2,10 +2,7 @@
 layout: default
 ---
 
-I am a tenure-track assistant professor in the Department of Computer Science at the University of Maryland, College Park (UMD). I am a member of the [CLIP (Computational Linguistics and Information Processing) lab](https://wiki.umiacs.umd.edu/clip/index.php/Main_Page).
-
-**I am recruiting 1-2 PhD students to start fall 2027. UMD CS' application deadline is December 4, 2026. Please apply [here](https://www.cs.umd.edu/grad/apply) and list me by name.** \\
-I am unable to respond to emails regarding PhD admissions, but I check each application that mentions me as a prospective advisor. Please see my [Contact page]({{ site.baseurl }}/contact/#phd-admissions-2027-cycle) for more info, including topics of interest.
+I am a tenure-track assistant professor in the Department of Computer Science at the University of Maryland, College Park (UMD). I am a member of the [CLIP (Computational Linguistics and Information Processing) lab](https://clip.umiacs.umd.edu/).
 
 My expertise is at the intersection of natural language processing (NLP), empirical machine learning, and explainable AI. I research the **interpretability of language models (LMs)** and other neural networks, with the goal of increasing their transparency, reliability, safety, and utility. I also focus on providing natural language explanations to users of LMs that are faithful to models' internal operations.
 
@@ -74,9 +71,13 @@ Previously, I was a postdoctoral researcher at the Allen Institute for AI (Ai2) 
   </ul>
 </div>
 
-
 <p style="font-weight: bold; color: black; font-size: 1.1em; margin-top: 50px; margin-bottom: 20px;">We are grateful to the following sponsors for their support of our research:</p>
-<div style="display: flex; flex-direction: row; gap: 24px; align-items: center; justify-content: center; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px;">
+<div style="display: flex; flex-direction: row; gap: 24px; align-items: center; justify-content: center; flex-wrap: wrap; padding-bottom: 8px;">
+  <div style="flex: 0 0 auto;">
+    <a href="https://www.schmidtsciences.org/" target="_blank" rel="noopener">
+      <img src="{{ site.baseurl }}/assets/sponsors/schmidt-sciences.svg" alt="Schmidt Sciences" style="width: 140px; height: 80px; object-fit: contain; border-radius: 8px;">
+    </a>
+  </div>
   <div style="flex: 0 0 auto;">
     <a href="https://coefficientgiving.org/" target="_blank" rel="noopener">
       <img src="{{ site.baseurl }}/assets/sponsors/cg.png" alt="Sponsor" style="width: 140px; height: 80px; object-fit: contain; border-radius: 8px;">
